@@ -1,4 +1,5 @@
-Meu Repositório de códigos em C
+# RepC
+*Meu Repositório de códigos em C*
 
 Aqui tem códigos que eu fiz enquanto estudo C e arquivos necessários para os códigos. Dentre os código tem os exercicio de videoaulas(geralmente do youtube) e os que eu fiz por pura vontade... Os códigos de exercicios de video estão com um vd no nome.
 
